@@ -11,12 +11,6 @@ A beautiful, modern weather application built with React, Vite, and Material UI.
 - ⚡ **Fast Performance** - Built with Vite for lightning-fast development
 - 🔒 **Secure** - API keys stored in environment variables
 
-## Screenshots
-
-| Sunny | Cloudy | Rainy | Cold |
-|-------|--------|-------|------|
-| ![Sunny](docs/sunny.png) | ![Cloudy](docs/cloudy.png) | ![Rainy](docs/rainy.png) | ![Cold](docs/cold.png) |
-
 ## Tech Stack
 
 - **Frontend**: React 19, Vite 8
